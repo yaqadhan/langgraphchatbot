@@ -1,0 +1,67 @@
+# Python bytecode and caches
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+venv/
+.venv/
+ENV/
+env/
+
+# Environment variables and secrets
+.env
+.env.*
+*.env
+
+# Build and distribution
+build/
+dist/
+*.egg-info/
+.eggs/
+*.manifest
+*.spec
+
+# Testing and coverage
+.pytest_cache/
+.coverage*
+.tox/
+.nox/
+
+# Type checking
+.mypy_cache/
+.pytype/
+.pyre/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# IDE/editor
+.vscode/
+.idea/
+*.code-workspace
+
+# System files (Windows/OneDrive/macOS)
+Thumbs.db
+Desktop.ini
+tmp/
+.DS_Store
+
+# Logs and local data
+*.log
+logs/
+
+# Tooling
+.cache/
+.hypothesis/
+.coverage
+
+# Cursor/Editor tooling
+.cursor/
+
+# SQLite/DB files (optional local dev)
+*.sqlite3
+*.db
+
+# Node/npm leftovers (if any frontend assets later)
+node_modules/
