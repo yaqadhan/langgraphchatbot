@@ -1,15 +1,19 @@
 # LangGraph Chatbot (Bayan Agent)
 
+
 A Python chatbot using LangGraph with tool use, human-interrupts, and a simple Flask server that mimics OpenAI Chat Completions API. Also includes a CLI runner for local conversations with human-in-the-loop when needed.
 
-Repo: https://github.com/yaqadhan/langgraphchatbot.git
+Repo: `https://github.com/yaqadhan/langgraphchatbot.git`
 
 ## Features
 - **LangGraph orchestration** with `StateGraph`, `ToolNode`, and in-memory checkpointing
-- **Bayan Agent** system prompt with guardrails (normal mode vs Task mode)
+- **Alyaqadhan Agent** system prompt with guardrails (normal mode vs Task mode)
 - **Tools**:
   - `tavily_search`: fetch up-to-date info from the web
   - `human_assistance`: interrupt graph and request human input for complex decisions
+  - `get_time`: current timestamp in ISO format
+  - `get_weather`: demo current weather via Open-Meteo
+  - `math_solver`: safe evaluation of simple expressions
 - **Flask server** with OpenAI-compatible endpoints
 - **CLI runner** with human-interrupt resume flow
 

@@ -138,6 +138,4 @@ def health():
 
 
 if __name__ == '__main__':
-    print("[v0] Starting Flask server...")
-    print("[v0] Debug mode: OFF (prevents duplicate processes)")
     app.run(host='0.0.0.0', port=5000, debug=True)
