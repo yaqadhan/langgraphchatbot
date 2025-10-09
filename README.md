@@ -27,8 +27,7 @@ chatbot/
 │  ├─ nodes.py            # Core chatbot node + mode guardrails
 │  ├─ state.py            # TypedDict state with message accumulator
 │  └─ tools.py            # Tool definitions (tavily_search, human_assistance)
-└─ CHATBOT/
-   └─ README.md           # This file
+└─ README.md           # This file
 ```
 
 ## Prerequisites
